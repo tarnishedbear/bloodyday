@@ -1,0 +1,23 @@
+name: BloodyDay
+version: 1.0.0
+main: com.theossmp.bloodyday.BloodyDayPlugin
+api-version: '1.21'
+author: TheosSMP
+description: BloodyDay heart economy, random target system, and permanent heart items.
+
+commands:
+  bloodyday:
+    description: Main command for BloodyDay
+    usage: /bloodyday <start|stop|target|heartgive|reload|info>
+    permission: bloodyday.player
+
+permissions:
+  bloodyday.admin:
+    description: Full administrative access to BloodyDay
+    default: op
+  bloodyday.target:
+    description: Allows viewing personal target
+    default: true
+  bloodyday.player:
+    description: Basic BloodyDay player permissions
+    default: true

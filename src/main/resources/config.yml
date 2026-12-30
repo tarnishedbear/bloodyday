@@ -1,0 +1,69 @@
+# ==========================================
+# BloodyDay Configuration
+# ==========================================
+
+hearts:
+  starting: 10
+  min-victim-hearts: 7
+  normal-kill-reward: 1
+  normal-victim-penalty: 1
+  target-kill-reward: 2
+  target-victim-penalty: 1
+  # Set to 0 or negative to disable max heart limit
+  max-hearts: 20
+
+event:
+  pvp-protection-minutes: 30
+  countdown-broadcast-minutes:
+    - 30
+    - 20
+    - 10
+    - 5
+    - 1
+
+targets:
+  enabled: true
+  prefer-unique: true
+
+heart-item:
+  material: RED_DYE
+  display-name: "&c&lPermanent Heart"
+  lore:
+    - "&7Right-click to gain +1 permanent heart."
+
+database:
+  file: "bloodyday.db"
+
+debug: false
+
+sounds:
+  event-start: "ENTITY_ENDER_DRAGON_GROWL"
+  pvp-enabled: "ENTITY_WITHER_SPAWN"
+  kill-normal: "ENTITY_EXPERIENCE_ORB_PICKUP"
+  kill-target: "UI_TOAST_CHALLENGE_COMPLETE"
+  heart-item-use: "ENTITY_PLAYER_LEVELUP"
+
+messages:
+  prefix: "&4&lBLOODYDAY &8» &r"
+  no-permission: "&cYou do not have permission to do that."
+  only-players: "&cOnly players can use this command."
+  event-started: "&4&lBLOODYDAY &cThe hunt begins!"
+  event-already-running: "&cA BloodyDay event is already running."
+  event-not-running: "&cNo BloodyDay event is currently running."
+  protection-active: "&ePvP protection is active for %time%."
+  protection-blocked: "&ePvP is disabled during BloodyDay protection! (%time% remaining)"
+  pvp-enabled: "&4&lBLOODYDAY &cTHE HUNT IS ON!"
+  economy-frozen: "&cHeart economy has been frozen!"
+  target-assigned: "&cYour target is &f%target%&c!"
+  target-none: "&7You do not have an active target."
+  target-disabled: "&cThe target system is currently disabled."
+  kill-normal-killer: "&a+1 Heart &7(Killed %victim%)"
+  kill-normal-victim: "&c-1 Heart &7(Killed by %killer%)"
+  kill-target-killer: "&4TARGET ELIMINATED! &a+2 Hearts &7(Killed %victim%)"
+  kill-target-victim: "&c-1 Heart &7(Eliminated by %killer%)"
+  kill-protected-victim: "&7No heart transfer: %victim% has %hearts% or fewer hearts."
+  kill-duplicate: "&7No heart transfer: you already claimed a heart reward from %victim%."
+  heart-item-used: "&aYou gained +1 permanent heart!"
+  heart-item-max: "&cYou have already reached the maximum heart limit (%max%)."
+  heart-item-given: "&aGave %amount%x Permanent Heart item(s) to %player%."
+  config-reloaded: "&aBloodyDay configuration reloaded."
